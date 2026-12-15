@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # 💫 About Me:
 🌱 I'm Currently learning Data Science,Software Development and AI to build data-driven applications<br><br>
-👨‍💻 MCA Student passionate about AI and Data Science.<br><br>
+👨‍💻 MCA Graduate passionate about AI and Data Science.<br><br>
 📫 Reach out to me at yogithanb@gmail.com
 
 
